@@ -1,0 +1,14 @@
+{
+  "name": "璞真文學",
+  "origin": { "lat": 25.1049513, "lon": 121.5167337 },
+  "planUpAzimuth": 40.25,
+  "utcOffset": 8,
+  "groundElevation": 2.4,
+  "geoidHeight": 17.5,
+  "storyHeight": { "first": 4.2, "typical": 3.3 },
+  "floors": { "min": 3, "max": 10, "default": 10 },
+  "footprint": [[14, 707], [693, 707], [693, 165], [853, 77], [1128, 36], [2483, 36], [2483, 1746], [14, 1746]],
+  "buildingTiles": 0,
+  "terrain": "puzhen-terrain.bin",
+  "street": "puzhen-street"
+}

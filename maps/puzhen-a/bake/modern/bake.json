@@ -1,0 +1,691 @@
+{
+ "version": 1,
+ "style": "modern",
+ "geometry": "house.glb",
+ "layers": {
+  "sky": {
+   "1024": "sky-1024.exr",
+   "2048": "sky-2048.exr"
+  },
+  "sun": {
+   "1024": "sun-1024.exr",
+   "2048": "sun-2048.exr"
+  },
+  "lamp": {
+   "1024": "lamp-1024.exr",
+   "2048": "lamp-2048.exr"
+  }
+ },
+ "intensity": 3.141592653589793,
+ "sunTime": {
+  "date": {
+   "year": 2026,
+   "month": 6,
+   "day": 21
+  },
+  "minutes": 480
+ },
+ "info": {
+  "bakedAt": "2026-12-22 12:00",
+  "blender": "5.3.1",
+  "samples": {
+   "sky": 512,
+   "sun": 128,
+   "lamp": 384
+  },
+  "texelCm": 2.26,
+  "seconds": {
+   "sky": 70.6,
+   "sun": 17.4,
+   "lamp": 76.8
+  },
+  "light": {
+   "sky": 9,
+   "sun": 9.6,
+   "outdoor": 0.3,
+   "lampWindowed": 5,
+   "lampDark": 6,
+   "lampToWhite": 0.75,
+   "shade": 1.5
+  }
+ },
+ "shapes": {
+  "house/wall": {
+   "triangles": 720,
+   "center": [
+    17.0326,
+    1.6342,
+    4.9909
+   ],
+   "size": [
+    14.85,
+    2.8,
+    8
+   ]
+  },
+  "house/doorFrame": {
+   "triangles": 468,
+   "center": [
+    14.8723,
+    1.375,
+    5.8408
+   ],
+   "size": [
+    14.59,
+    2.1,
+    6.37
+   ]
+  },
+  "house/railing": {
+   "triangles": 24,
+   "center": [
+    18.285,
+    0.55,
+    0.61
+   ],
+   "size": [
+    3.35,
+    1.1,
+    0.85
+   ]
+  },
+  "house/windowFrame": {
+   "triangles": 228,
+   "center": [
+    21.9071,
+    1.5,
+    3.0284
+   ],
+   "size": [
+    6.3,
+    1.2,
+    5.64
+   ]
+  },
+  "house/leaf-elevator": {
+   "triangles": 24,
+   "center": [
+    11.6575,
+    1.05,
+    5.46
+   ],
+   "size": [
+    3.21,
+    2.1,
+    0.05
+   ]
+  },
+  "house/dark": {
+   "triangles": 120,
+   "center": [
+    12.092,
+    1.35,
+    7.3587
+   ],
+   "size": [
+    3.979,
+    2.05,
+    2.845
+   ]
+  },
+  "house/leaf-fire": {
+   "triangles": 36,
+   "center": [
+    11.7867,
+    1.05,
+    6.7433
+   ],
+   "size": [
+    5.375,
+    2.1,
+    2.81
+   ]
+  },
+  "house/leaf-unit": {
+   "triangles": 24,
+   "center": [
+    12.2925,
+    1.05,
+    8.235
+   ],
+   "size": [
+    5.01,
+    2.1,
+    0.08
+   ]
+  },
+  "house/metal": {
+   "triangles": 576,
+   "center": [
+    12.2925,
+    1.4997,
+    8.235
+   ],
+   "size": [
+    3.995,
+    0.03,
+    0.09
+   ]
+  },
+  "house/floor-wood#0": {
+   "triangles": 6,
+   "center": [
+    18.8825,
+    0,
+    5.7425
+   ],
+   "size": [
+    9.05,
+    0,
+    3.24
+   ]
+  },
+  "house/ceiling": {
+   "triangles": 22,
+   "center": [
+    17.7728,
+    2.8,
+    4.1067
+   ],
+   "size": [
+    14.5,
+    0,
+    7.74
+   ]
+  },
+  "house/floor-wood#1": {
+   "triangles": 2,
+   "center": [
+    20.305,
+    0,
+    2.835
+   ],
+   "size": [
+    2.39,
+    0,
+    3.25
+   ]
+  },
+  "house/floor-wood#2": {
+   "triangles": 2,
+   "center": [
+    22.835,
+    0,
+    2.835
+   ],
+   "size": [
+    2.67,
+    0,
+    3.25
+   ]
+  },
+  "house/floor-tile#3": {
+   "triangles": 2,
+   "center": [
+    18.12,
+    0,
+    3.545
+   ],
+   "size": [
+    1.98,
+    0,
+    2.97
+   ]
+  },
+  "house/floor-tile#4": {
+   "triangles": 2,
+   "center": [
+    16.125,
+    0,
+    3.92
+   ],
+   "size": [
+    2.01,
+    0,
+    3.72
+   ]
+  },
+  "house/floor-tile#5": {
+   "triangles": 4,
+   "center": [
+    16.68,
+    0,
+    1.2533
+   ],
+   "size": [
+    3.99,
+    0,
+    1.65
+   ]
+  },
+  "house/floor-tile#6": {
+   "triangles": 4,
+   "center": [
+    13.19,
+    0,
+    6.9733
+   ],
+   "size": [
+    5.35,
+    0,
+    2.61
+   ]
+  },
+  "house/slab": {
+   "triangles": 24,
+   "center": [
+    16.975,
+    1.399,
+    4.33
+   ],
+   "size": [
+    15.57,
+    3.406,
+    8.64
+   ]
+  },
+  "house/downlight": {
+   "triangles": 3360,
+   "center": [
+    18.1267,
+    2.796,
+    4.4253
+   ],
+   "size": [
+    13.59,
+    0.012,
+    6.505
+   ]
+  },
+  "furniture/cabinetWhite": {
+   "triangles": 180,
+   "center": [
+    20.4183,
+    1.1627,
+    4.106
+   ],
+   "size": [
+    7.53,
+    2.3,
+    5.385
+   ]
+  },
+  "furniture/counter": {
+   "triangles": 12,
+   "center": [
+    15.54,
+    0.88,
+    3.49
+   ],
+   "size": [
+    0.64,
+    0.04,
+    2.56
+   ]
+  },
+  "furniture/steel": {
+   "triangles": 260,
+   "center": [
+    18.0526,
+    0.71,
+    2.5157
+   ],
+   "size": [
+    3.82,
+    2,
+    2.905
+   ]
+  },
+  "furniture/steelDark": {
+   "triangles": 268,
+   "center": [
+    15.5637,
+    0.9111,
+    2.9238
+   ],
+   "size": [
+    0.36,
+    0.006,
+    1.78
+   ]
+  },
+  "furniture/metal": {
+   "triangles": 4684,
+   "center": [
+    18.6253,
+    1.2288,
+    4.0284
+   ],
+   "size": [
+    8.7545,
+    2.779,
+    6.2575
+   ]
+  },
+  "furniture/cooktop": {
+   "triangles": 12,
+   "center": [
+    15.56,
+    0.904,
+    2.85
+   ],
+   "size": [
+    0.46,
+    0.008,
+    0.7
+   ]
+  },
+  "furniture/dark": {
+   "triangles": 504,
+   "center": [
+    17.6814,
+    0.7492,
+    2.5611
+   ],
+   "size": [
+    7.54,
+    2.3,
+    4.135
+   ]
+  },
+  "furniture/ceramic": {
+   "triangles": 952,
+   "center": [
+    18.819,
+    0.4945,
+    3.2762
+   ],
+   "size": [
+    6.1456,
+    0.98,
+    3.4106
+   ]
+  },
+  "furniture/wood": {
+   "triangles": 1008,
+   "center": [
+    19.305,
+    0.4244,
+    5.2721
+   ],
+   "size": [
+    5.785,
+    1.05,
+    6.285
+   ]
+  },
+  "furniture/mirror:17.52,4.46": {
+   "triangles": 12,
+   "center": [
+    17.307,
+    1.5,
+    4.46
+   ],
+   "size": [
+    0.018,
+    0.788,
+    0.618
+   ]
+  },
+  "furniture/fabric": {
+   "triangles": 10016,
+   "center": [
+    21.4427,
+    0.5025,
+    4.8743
+   ],
+   "size": [
+    3.486,
+    0.9,
+    6.26
+   ]
+  },
+  "furniture/rug": {
+   "triangles": 448,
+   "center": [
+    21.7591,
+    0.5527,
+    6.8564
+   ],
+   "size": [
+    2,
+    0.8437,
+    2.0754
+   ]
+  },
+  "furniture/linen": {
+   "triangles": 10448,
+   "center": [
+    21.8493,
+    0.5946,
+    2.4272
+   ],
+   "size": [
+    4.7625,
+    2.73,
+    5.9886
+   ]
+  },
+  "furniture/appliance": {
+   "triangles": 12,
+   "center": [
+    15.58,
+    0.9,
+    5.13
+   ],
+   "size": [
+    0.7,
+    1.8,
+    0.7
+   ]
+  },
+  "furniture/mirror:16.72,7.58": {
+   "triangles": 12,
+   "center": [
+    16.72,
+    1.55,
+    7.588
+   ],
+   "size": [
+    0.488,
+    0.788,
+    0.018
+   ]
+  },
+  "furniture/lampshade": {
+   "triangles": 1184,
+   "center": [
+    18.7751,
+    1.5762,
+    6.6488
+   ],
+   "size": [
+    5.3348,
+    1.0679,
+    6.0848
+   ]
+  },
+  "furniture/artwork": {
+   "triangles": 8,
+   "center": [
+    22.0391,
+    1.3487,
+    5.3306
+   ],
+   "size": [
+    1.5701,
+    1.2555,
+    6.2758
+   ]
+  },
+  "furniture/model:dining_chair_02": {
+   "triangles": 11396,
+   "center": [
+    18.2689,
+    0.5298,
+    6.9171
+   ],
+   "size": [
+    1.8804,
+    0.9697,
+    1.035
+   ]
+  },
+  "furniture/model:modern_coffee_table_01": {
+   "triangles": 2850,
+   "center": [
+    21.6256,
+    0.2464,
+    6.0547
+   ],
+   "size": [
+    1.1998,
+    0.39,
+    0.5999
+   ]
+  },
+  "furniture/model:modern_wooden_cabinet": {
+   "triangles": 11399,
+   "center": [
+    21.6181,
+    0.3766,
+    4.9152
+   ],
+   "size": [
+    2.44,
+    0.6801,
+    0.5201
+   ]
+  },
+  "furniture/model:side_table_01": {
+   "triangles": 2756,
+   "center": [
+    23.31,
+    0.2515,
+    1.52
+   ],
+   "size": [
+    0.45,
+    0.4997,
+    0.4
+   ]
+  },
+  "furniture/model:ceramic_vase_01": {
+   "triangles": 5694,
+   "center": [
+    18.6918,
+    0.9195,
+    6.4731
+   ],
+   "size": [
+    3.6876,
+    0.7162,
+    2.8404
+   ]
+  },
+  "furniture/model:carved_wooden_plate": {
+   "triangles": 3800,
+   "center": [
+    19.12,
+    0.7162,
+    6.71
+   ],
+   "size": [
+    5.8698,
+    0.6478,
+    1.6668
+   ]
+  },
+  "furniture/model:hanging_picture_frame_01": {
+   "triangles": 5691,
+   "center": [
+    21.853,
+    1.6136,
+    5.5024
+   ],
+   "size": [
+    1.555,
+    0.8616,
+    6.2897
+   ]
+  },
+  "furniture/model:standing_picture_frame_01": {
+   "triangles": 1630,
+   "center": [
+    22.5734,
+    0.8131,
+    4.8165
+   ],
+   "size": [
+    0.2076,
+    0.2484,
+    0.1261
+   ]
+  },
+  "furniture/model:potted_plant_04": {
+   "triangles": 4749,
+   "center": [
+    19.317,
+    0.899,
+    2.3524
+   ],
+   "size": [
+    0.1861,
+    0.2702,
+    0.169
+   ]
+  },
+  "furniture/model:potted_plant_02": {
+   "triangles": 4141,
+   "center": [
+    22.9681,
+    0.2626,
+    7.1999
+   ],
+   "size": [
+    0.4018,
+    0.2887,
+    0.4036
+   ]
+  },
+  "furniture/model:potted_plant_02~1": {
+   "triangles": 608,
+   "center": [
+    23.0337,
+    0.453,
+    7.2365
+   ],
+   "size": [
+    0.5993,
+    0.5395,
+    0.5499
+   ]
+  },
+  "furniture/model:modern_ceiling_lamp_01": {
+   "triangles": 260,
+   "center": [
+    18.2704,
+    1.6983,
+    7.2201
+   ],
+   "size": [
+    0.0707,
+    0.0853,
+    0.0707
+   ]
+  },
+  "furniture/model:modern_ceiling_lamp_01~1": {
+   "triangles": 525,
+   "center": [
+    18.2694,
+    2.1779,
+    7.2207
+   ],
+   "size": [
+    0.292,
+    1.0648,
+    0.2927
+   ]
+  }
+ }
+}

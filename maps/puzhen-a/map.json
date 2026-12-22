@@ -1,0 +1,19 @@
+{
+  "name": "璞真文學 A 戶",
+  "source": {
+    "type": "plan",
+    "url": "plan.json"
+  },
+  "site": "../sites/puzhen.json",
+  "lighting": {
+    "sunDirection": [
+      0.5,
+      0.7,
+      0.5
+    ]
+  },
+  "bake": {
+    "modern": "bake/modern/bake.json",
+    "japanese-hotel": "bake/japanese-hotel/bake.json"
+  }
+}

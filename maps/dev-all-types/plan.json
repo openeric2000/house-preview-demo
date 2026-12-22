@@ -1,0 +1,59 @@
+{
+  "name": "全類型測試（開發用）",
+  "ceilingHeight": 290,
+  "defaults": { "doorHeight": 215 },
+  "walls": [
+    { "id": "n", "a": [0, 0], "b": [1000, 0], "type": "exterior" },
+    { "id": "e", "a": [1000, 0], "b": [1000, 700], "type": "exterior" },
+    { "id": "s1", "a": [1000, 700], "b": [600, 700], "type": "exterior" },
+    { "id": "s2", "a": [600, 700], "b": [0, 700], "type": "exterior" },
+    { "id": "w", "a": [0, 700], "b": [0, 0], "type": "exterior" },
+    { "id": "mid", "a": [600, 0], "b": [600, 400], "type": "interior" },
+    { "id": "mid2", "a": [600, 400], "b": [600, 700], "type": "interior" },
+    { "id": "bath", "a": [600, 400], "b": [1000, 400], "type": "interior" },
+    { "id": "diag", "a": [450, 0], "b": [600, 150], "type": "interior" },
+    { "id": "half", "a": [450, 400], "b": [450, 560], "type": "interior", "thickness": 10, "height": 110, "extend": false },
+    { "id": "r1", "a": [0, 700], "b": [0, 860], "type": "railing" },
+    { "id": "r2", "a": [0, 860], "b": [600, 860], "type": "railing", "extend": true },
+    { "id": "r3", "a": [600, 860], "b": [600, 700], "type": "railing" }
+  ],
+  "openings": [
+    { "wall": "n", "offset": 100, "width": 200, "type": "window" },
+    { "wall": "n", "offset": 700, "width": 150, "type": "window" },
+    { "wall": "e", "offset": 450, "width": 100, "type": "window", "sill": 130, "height": 80 },
+    { "wall": "s1", "offset": 100, "width": 120, "type": "window" },
+    { "wall": "s2", "offset": 150, "width": 300, "type": "french" },
+    { "wall": "w", "offset": 100, "width": 100, "type": "door", "hinge": "a", "opensInto": "客餐廳" },
+    { "wall": "mid", "offset": 250, "width": 90, "type": "door", "hinge": "a", "opensInto": "臥室" },
+    { "wall": "mid2", "offset": 100, "width": 80, "type": "door", "height": 200, "hinge": "a", "opensInto": "浴室" },
+    { "wall": "diag", "offset": 60, "width": 90, "type": "opening" }
+  ],
+  "rooms": [
+    { "name": "客餐廳", "polygon": [[0, 0], [450, 0], [600, 150], [600, 700], [0, 700]] },
+    { "name": "儲藏室", "polygon": [[450, 0], [600, 0], [600, 150]], "floor": "stone", "ceiling": false },
+    { "name": "臥室", "polygon": [[600, 0], [1000, 0], [1000, 400], [600, 400]], "teleport": [760, 220], "heading": 90 },
+    { "name": "浴室", "polygon": [[600, 400], [1000, 400], [1000, 700], [600, 700]] },
+    { "name": "陽台", "polygon": [[0, 700], [600, 700], [600, 860], [0, 860]] }
+  ],
+  "furniture": [
+    { "type": "sofa", "position": [250, 60], "rotation": 0 },
+    { "type": "rug", "position": [250, 220], "rotation": 0 },
+    { "type": "tv-cabinet", "position": [250, 340], "rotation": 180 },
+    { "type": "kitchen", "position": [40, 560], "rotation": 270 },
+    { "type": "fridge", "position": [40, 400], "rotation": 270 },
+    { "type": "table", "position": [330, 560], "rotation": 0, "size": [180, 90, 75] },
+    { "type": "chair", "position": [300, 488], "rotation": 0 },
+    { "type": "chair", "position": [360, 632], "rotation": 180 },
+    { "type": "cabinet", "position": [530, 660], "rotation": 180 },
+    { "type": "washer", "position": [565, 45], "rotation": 0 },
+    { "type": "bed", "position": [890, 200], "rotation": 90 },
+    { "type": "wardrobe", "position": [800, 362], "rotation": 180 },
+    { "type": "desk", "position": [700, 40], "rotation": 0 },
+    { "type": "chair", "position": [700, 95], "rotation": 180, "model": false },
+    { "type": "bathtub", "position": [950, 610], "rotation": 90 },
+    { "type": "shower", "position": [940, 456], "rotation": 90, "size": [100, 100], "glassSides": ["front", "right"], "faucetSide": "left" },
+    { "type": "toilet", "position": [700, 655], "rotation": 180 },
+    { "type": "vanity", "position": [800, 435], "rotation": 0 }
+  ],
+  "spawn": { "position": [160, 440], "heading": 90 }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "璞真文學 梯廳（A、B、C 三戶共用）",
+  "walls": [
+    {"id": "n", "a": [959, 546], "b": [1512, 546], "type": "exterior", "thickness": 15},
+    {"id": "w", "a": [959, 546], "b": [959, 822], "type": "exterior", "thickness": 16},
+    {"id": "a-entry", "a": [1512, 546], "b": [1512, 770], "type": "exterior", "unit": "a"},
+    {"id": "b-entry", "a": [1276, 825], "b": [1573, 825], "type": "exterior", "unit": "b"},
+    {"id": "c-entry", "a": [965, 822], "b": [1097, 822], "type": "exterior", "unit": "c"},
+    {"id": "shaft-n", "a": [1097, 822], "b": [1276, 822], "type": "exterior"},
+    {"id": "col-se", "a": [1490, 781], "b": [1530, 781], "type": "exterior", "thickness": 82, "extend": false}
+  ],
+  "openings": [
+    {"wall": "n", "offset": 49, "width": 101, "type": "door", "closed": true, "leaf": "elevator"},
+    {"wall": "n", "offset": 258, "width": 112, "type": "door", "closed": true, "leaf": "elevator"},
+    {"wall": "n", "offset": 437, "width": 98, "type": "door", "closed": true, "leaf": "fire"},
+    {"wall": "w", "offset": 61, "width": 96, "type": "door", "closed": true, "leaf": "fire"},
+    {"wall": "a-entry", "offset": 51, "width": 110, "type": "door"},
+    {"wall": "b-entry", "offset": 102, "width": 99, "type": "door"},
+    {"wall": "c-entry", "offset": 11, "width": 110, "type": "door"},
+    {"wall": "shaft-n", "offset": 10, "width": 50, "type": "door", "closed": true, "leaf": "fire"}
+  ],
+  "rooms": [
+    {"name": "梯廳", "floor": "tile", "polygon": [[967, 554], [1502, 554], [1502, 723], [1488, 723], [1488, 815], [967, 815]]}
+  ]
+}

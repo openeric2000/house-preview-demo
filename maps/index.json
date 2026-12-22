@@ -1,0 +1,8 @@
+{
+  "default": "puzhen-a",
+  "maps": [
+    { "id": "puzhen-a", "name": "璞真文學 A 戶" },
+    { "id": "puzhen-b", "name": "璞真文學 B 戶" },
+    { "id": "puzhen-c", "name": "璞真文學 C 戶" }
+  ]
+}
